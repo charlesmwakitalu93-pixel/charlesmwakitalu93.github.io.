@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "sauti.za.mtaani.app",
+      "sha256_cert_fingerprints": [
+        "29:94:e3:c0:c3:03:a2:24:f1:6a:b6:d0:82:85:53:46:01:ce:d0:6b:a3:f1:b7:1e:3b:a1:a7:93:8b:13:88:3e",
+        "4e:bc:2c:e6:ec:27:ed:c9:aa:4c:92:5c:60:f4:90:ce:09:e2:04:51:de:d2:f9:6f:5a:a2:c0:30:76:68:98:18"
+      ]
+    }
+  }
+]
